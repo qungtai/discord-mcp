@@ -89,6 +89,7 @@ Or configure manually in `~/.claude.json`:
 <summary>Claude Desktop</summary>
 
 Edit the configuration file for your operating system:
+
 - macOS: `~/Library/Application Support/Claude/claude_desktop_config.json`
 - Windows: `%APPDATA%/Claude/claude_desktop_config.json`
 - Linux: `~/.config/Claude/claude_desktop_config.json` (unofficial builds)
@@ -512,6 +513,7 @@ The default toolsets expose 40 tools. Clients with a tool limit can narrow it, f
 ### Approval through elicitation
 
 Tools marked "asks for approval" require confirmation using MCP elicitation (`elicitation/create`). Destructive operations default to requiring approval, with six exceptions:
+
 - `discord_edit_message`: Editing the bot's own message replaces content without removing other users' history, so it needs no approval.
 - `discord_end_poll`: Discord only permits the poll author to end a poll, so this can only end the bot's own poll.
 - `discord_delete_pin`: Unpinning is reversible and removes no message content.
@@ -586,6 +588,7 @@ Run the full verification suite defined in [AGENTS.md](AGENTS.md).
 ### Releasing
 
 Releases are published automatically via the GitHub Actions `Release` workflow upon pushing a version tag (`v*.*.*`):
+
 1. Verifies the tag is on `main`, checks versions, and runs full test and coverage suites.
 2. Publishes the npm package to `@qungtai/discord-mcp` with provenance via npm trusted publishing.
 3. Builds and pushes the multi-arch container image to `ghcr.io/qungtai/discord-mcp`.
