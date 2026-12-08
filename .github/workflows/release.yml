@@ -92,7 +92,7 @@ jobs:
             echo "EOF"
           } >> "$GITHUB_ENV"
 
-      # docker/setup-qemu-action@v3.7.0
+      # docker/setup-qemu-action@v4.4.0
       - name: Set up QEMU
         uses: docker/setup-qemu-action@99012661954931238ded8c8b007157a8430204e1
 
