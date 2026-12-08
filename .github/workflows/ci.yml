@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        node-version: [22, 24]
+        node-version: [22, 24, 26]
     steps:
       # actions/checkout@v4.4.0
       - name: Checkout
@@ -28,8 +28,8 @@ jobs:
         with:
           node-version: ${{ matrix.node-version }}
 
-      - name: Enable Corepack
-        run: corepack enable
+      - name: Install pnpm
+        run: npm install --global "$(node -p "require('./package.json').packageManager")"
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
@@ -59,3 +59,7 @@ jobs:
 
       - name: Coverage check
         run: pnpm coverage:check
+
+      - name: Build Docker image
+        if: matrix.node-version == 26
+        run: docker build --tag discord-mcp:ci .
