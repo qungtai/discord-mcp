@@ -13,7 +13,7 @@ jobs:
   verify:
     runs-on: ubuntu-latest
     steps:
-      # actions/checkout@v4.4.0
+      # actions/checkout@v7.0.1
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
@@ -114,7 +114,7 @@ jobs:
       contents: read
       id-token: write
     steps:
-      # actions/checkout@v4.4.0
+      # actions/checkout@v7.0.1
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
@@ -172,7 +172,7 @@ jobs:
       contents: read
       packages: write
     steps:
-      # actions/checkout@v4.4.0
+      # actions/checkout@v7.0.1
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
@@ -230,7 +230,7 @@ jobs:
       contents: read
       id-token: write
     steps:
-      # actions/checkout@v4.4.0
+      # actions/checkout@v7.0.1
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
